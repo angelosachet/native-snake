@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Viper Rush</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Bungee:wght@400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="hud">
+      <h1>Viper Rush</h1>
+      <div class="stats">
+        <div class="stat-card">
+          <span class="label">Score Meter</span>
+          <span id="meter" class="value">💎 0</span>
+        </div>
+        <div class="stat-card">
+          <span class="label">Best</span>
+          <span id="best" class="value">0</span>
+        </div>
+        <div class="stat-card">
+          <span class="label">Speed</span>
+          <span id="speed" class="value">1x</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="play-area">
+      <div class="canvas-wrap">
+        <canvas id="board" width="640" height="640" aria-label="Snake game board"></canvas>
+        <div id="overlay" class="overlay visible">
+          <p id="overlay-text">Press any arrow key or tap Start</p>
+          <button id="start-btn" class="cta">Start Game</button>
+        </div>
+      </div>
+
+      <aside class="panel">
+        <h2>Controls</h2>
+        <ul>
+          <li>Arrows / WASD to move</li>
+          <li>Space to pause</li>
+          <li>R to restart</li>
+        </ul>
+
+        <div class="buttons">
+          <button id="pause-btn">Pause</button>
+          <button id="restart-btn">Restart</button>
+        </div>
+
+        <div class="mobile-pad" aria-label="Touch controls">
+          <button data-dir="up">▲</button>
+          <div class="pad-mid">
+            <button data-dir="left">◀</button>
+            <button data-dir="down">▼</button>
+            <button data-dir="right">▶</button>
+          </div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
